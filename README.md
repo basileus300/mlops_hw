@@ -7,7 +7,7 @@
 ## Запуск
 
 ```bash
-docker run --rm -p 8080:8080 ghcr.io/<владелец>/<репозиторий>:latest
+docker run --rm -p 8080:8080 ghcr.io/basileus300/mlops_hw:latest
 ```
 
 Собрать локально: `docker build -t mnist-oip .`
